@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">DevAscent</title>
+  <desc id="desc">Livro aberto com folhas crescendo e barras pixel subindo, em teal e laranja suave.</desc>
+  <rect x="8" y="8" width="224" height="224" rx="48" fill="#0B1F2A"/>
+  <!-- barras pixel subindo -->
+  <g>
+    <rect x="150" y="150" width="14" height="14" fill="#0E7C7B"/>
+    <rect x="150" y="132" width="14" height="14" fill="#0E7C7B"/>
+    <rect x="170" y="132" width="14" height="14" fill="#0E7C7B"/>
+    <rect x="170" y="114" width="14" height="14" fill="#0E7C7B"/>
+    <rect x="170" y="96" width="14" height="14" fill="#F59E6C"/>
+    <rect x="190" y="96" width="14" height="14" fill="#F59E6C"/>
+    <rect x="190" y="78" width="14" height="14" fill="#F59E6C"/>
+    <rect x="190" y="60" width="14" height="14" fill="#F59E6C"/>
+  </g>
+  <!-- folhas crescendo -->
+  <g fill="none" stroke="#F59E6C" stroke-width="7" stroke-linecap="round">
+    <path d="M104 118 C104 96 96 84 78 74"/>
+    <path d="M104 118 C104 92 114 78 132 68"/>
+  </g>
+  <path d="M78 74 C62 74 52 84 52 98 C68 98 78 88 78 74 Z" fill="#0E7C7B"/>
+  <path d="M132 68 C148 68 158 78 158 92 C142 92 132 82 132 68 Z" fill="#14A3A1"/>
+  <!-- livro aberto -->
+  <path d="M104 128 C88 114 62 110 40 118 L40 178 C62 170 88 174 104 188 C120 174 146 170 168 178 L168 118 C146 110 120 114 104 128 Z" fill="#E6F2F2"/>
+  <path d="M104 128 L104 188" stroke="#0E7C7B" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#0E7C7B" stroke-width="5" stroke-linecap="round" opacity="0.55">
+    <path d="M56 134 C70 130 86 132 94 138"/>
+    <path d="M56 152 C70 148 86 150 94 156"/>
+    <path d="M114 138 C122 132 138 130 152 134"/>
+    <path d="M114 156 C122 150 138 148 152 152"/>
+  </g>
+</svg>
